@@ -4,7 +4,7 @@ Welcome to Bedwars2023 GroupStats plugin wiki.
 
 # About REST API usage
 
-Main Link: <your_ip_address>:<your_port>/stats <br>
+Main Link: `<your_ip_address>:<your_port>/stats` <br>
 <br>
 Parameters: <br>
 `uuid` - The uuid of the player to search <br>
